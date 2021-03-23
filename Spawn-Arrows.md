@@ -57,6 +57,6 @@ The recipes to craft the special arrows are simple, most of them consist on an a
 ## How does it work?
 
 #### Customization
-The plugin offers a configuration file `config.yml` where almost all aspects of the plugin are available.
+The plugin offers a configuration file [config.yml](https://github.com/DrafaKiller/SpawnArrows/blob/master/src/main/resources/config.yml) where almost all aspects of the plugin are available.
 
 Disable the crafting, change the mob lifetime, enable mobs attack the owner, disable the mob lifetime, enable mobs to drop items and xp and even create or change recipes. Almost everything is available in the configuration file.
