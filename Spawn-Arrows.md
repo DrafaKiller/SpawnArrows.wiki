@@ -52,7 +52,7 @@ Mobs spawned by the arrow won't live forever, the more level the arrow is the mo
 When a mob that was spawned by a special arrow dies, it won't drop items nor xp. This is to prevent item farming, like multiplication, converting an item into other or converting items into xp.
 
 #### Recipes
-The recipes to craft the special arrows are simple, most of them co nsist on an arrow and the common drops of the mob. Recipes will show on the knowledge book when crafted.
+The recipes to craft the special arrows are simple, most of them consist on an arrow combined with the common drops of the mob. Recipes will show on the knowledge book when crafted. [List of all default recipes.](https://github.com/DrafaKiller/SpawnArrows/wiki/Recipes)
 
 ## How does it work?
 
