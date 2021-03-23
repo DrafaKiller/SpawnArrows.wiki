@@ -2,6 +2,8 @@
 
 A PaperMC plugin for minecraft.
 
+![SpawnArrows - Zombie](https://user-images.githubusercontent.com/42767829/112081563-c2c71f80-8b7b-11eb-83cc-bbbc222b303c.png)
+
 ## What is this plugin?
 
 Spawn Arrows is a plugin that allows you to craft and use special arrows that spawn mobs where it hits. For example crafting a Zombie Spawn Arrow by combining an arrow and 8 rotten flesh on a crafting table. Most crafting is based on the mob's drops.
